@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812053697290",
+    "project_id": "blue-eyed-clowns-manage-as6bea",
+    "storage_bucket": "blue-eyed-clowns-manage-as6bea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812053697290:android:8f5fede5965a960a4ce0f3",
+        "android_client_info": {
+          "package_name": "com.mycompany.blueeyedclownsmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmWdBkaQOEMexk8WMQiyl8T3yZv1p6o34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
